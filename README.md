@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12334A,50:1F5FA8,100:2E9CCA&height=190&section=header&text=Teja%20S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Excel%20%C2%B7%20SQL%20(MySQL)%20%C2%B7%20Python%20%C2%B7%20Power%20BI&descAlignY=58&descSize=17" alt="Teja S — Data Analyst" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2239,50:12334A,100:1F5FA8&height=215&section=header&text=Teja%20S&fontSize=52&fontColor=ffffff&fontAlignY=34&desc=Data%20Analyst%20%7C%20Excel%20%C2%B7%20SQL%20(MySQL)%20%C2%B7%20Python%20%C2%B7%20Power%20BI&descAlignY=60&descSize=17" alt="Teja S — Data Analyst" width="100%"/>
 </p>
 
 <p align="center">
@@ -118,5 +118,5 @@ Excel analysis of **2,343 patient records** — cleaned and transformed in Power
 <p align="center"><strong>I am open to Data Analyst opportunities</strong> where I can apply Excel, SQL, Python and Power BI to turn operational and business data into clear, decision-ready insights. 📊</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9CCA,50:1F5FA8,100:12334A&height=110&section=footer" alt="Footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F5FA8,50:12334A,100:0B2239&height=110&section=footer" alt="Footer" width="100%"/>
 </p>
